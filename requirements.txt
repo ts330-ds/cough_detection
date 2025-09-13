@@ -1,0 +1,29 @@
+# Core
+numpy
+pandas
+scikit-learn
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Jupyter & IPytho
+ipython
+
+# NLP
+nltk
+spacy
+transformers
+
+# Audio / Images (for your cough project)
+librosa
+soundfile
+opencv-python
+
+# Utilities
+joblib
+requests
+
+torch==2.8.0

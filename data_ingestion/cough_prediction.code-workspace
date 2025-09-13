@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "cough_prediction",
+			"path": ".."
+		},
+		{
+			"name": "coughvid_20211012",
+			"path": "../../../Downloads/coughvid_20211012"
+		}
+	],
+	"settings": {}
+}
